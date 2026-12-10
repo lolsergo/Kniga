@@ -1,0 +1,11 @@
+:HL["/Kniga/_next/static/chunks/2mzrnztmm0uox.css","style"]
+:HL["/Kniga/_next/static/media/1162af63fcaf8ea1-s.p.42z9vm7u0i9n-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Kniga/_next/static/media/276a8f4fe816cb6b-s.p.2v2sz4qlut9s1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Kniga/_next/static/media/3a41be36334ec777-s.p.3_q_pmj-3v7pv.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Kniga/_next/static/media/3fa4db8b844e05e3-s.p.0g4pmka8j2u20.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Kniga/_next/static/media/73c8302d2fdfe340-s.p.30xqm3yldpj47.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Kniga/_next/static/media/7c42b85337e0c4bb-s.p.012bmydply3go.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Kniga/_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Kniga/_next/static/media/9f5be66613d9c872-s.p.27korwsf9c79u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"RF3D1PjLCphBegdiWw3zB","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
