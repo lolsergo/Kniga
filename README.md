@@ -12,7 +12,7 @@
 
 Книга публикуется сюда: https://lolsergo.github.io/Kniga/
 
-Сборка для Pages: `GITHUB_PAGES=1 NA_POLYAH_EXPORT=1 npm run build`.
+На Pages уходит готовая папка `pages/`. После пуша в `main` workflow выкладывает её как есть.
 
 ## Запуск локально
 
